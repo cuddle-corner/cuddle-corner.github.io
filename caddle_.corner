@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>caddle_.corner | Special Gifts</title>
+    <style>
+        /* General Styles */
+        :root {
+            --primary-color: #d4af37; /* Goldish color */
+            --dark-color: #1a1a1a;
+            --light-color: #f4f4f4;
+            --text-color: #333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #fff;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--dark-color);
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            flex-direction: column-reverse;
+            padding: 50px 5%;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .hero-text {
+            flex: 1;
+            text-align: center;
+        }
+
+        .hero-text h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--dark-color);
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .hero-image {
+            flex: 1;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            /* Placeholder image of a gift/box */
+            object-fit: cover;
+        }
+
+        /* Product Section */
+        .product-info {
+            background-color: var(--light-color);
+            padding: 50px 5%;
+            text-align: center;
+        }
+
+        .product-info h2 {
+            margin-bottom: 20px;
+            color: var(--dark-color);
+        }
+
+        .product-info p {
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+
+        /* Order Button */
+        .btn-instagram {
+            display: inline-block;
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(220, 39, 67, 0.3);
+        }
+
+        .btn-instagram:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(220, 39, 67, 0.4);
+        }
+
+        /* Location & Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 40px 5%;
+            text-align: center;
+        }
+
+        .location-box {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .location-box span {
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        .socials {
+            margin-top: 20px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Desktop Layout Adjustment */
+        @media (min-width: 768px) {
+            .hero {
+                flex-direction: row;
+                text-align: left;
+                height: 80vh;
+                min-height: 500px;
+            }
+            
+            .hero-text {
+                text-align: left;
+                padding-right: 40px;
+            }
+
+            .hero-text h1 {
+                font-size: 3.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">caddle_<span>corner</span></div>
+    </header>
+
+    <!-- Main Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Buy special gift for special</h1>
+            <p>Discover the elegance of our <strong>Humper Hand Made</strong> collection. Crafted with love in Alibag, perfect for that unique someone.</p>
+            <a href="https://instagram.com/caddle_.corner" target="_blank" class="btn-instagram">
+                Order Now via DM
+            </a>
+        </div>
+        <div class="hero-image">
+            <!-- Using a placeholder image from Unsplash representing a gift/handmade item -->
+            <img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hand Made Gift">
+        </div>
+    </section>
+
+    <!-- Product Details -->
+    <section class="product-info">
+        <h2>The Hamper HandMade collection</h2>
+        <p>We specialize in creating unique, handcrafted pieces. Each item is made with precision and care, ensuring that your gift is one-of-a-kind. Perfect for birthdays, anniversaries, or just because.</p>
+        <div class="location-box">
+            📍 Based in <span>Alibag</span>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>caddle_.corner</h3>
+        <p>For Orders & Inquiries</p>
+        <a href="https://instagram.com/caddle_.corner" class="btn-instagram" style="margin-top: 15px; font-size: 0.9rem; padding: 10px 20px;">
+            DM @caddle_.corner
+        </a>
+        <div class="socials">
+            &copy; 2023 caddle_.corner. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
